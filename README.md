@@ -26,8 +26,8 @@ _2–3 sentences: the problem, who it's for, and why it only makes sense in 3D/V
 
 | Area | Tool |
 |---|---|
-| Engine | Unity 2022.3 LTS (C#) |
-| XR | PICO Unity Integration SDK, XR Interaction Toolkit |
+| Engine | Unity 6000.3 LTS (C#) |
+| XR | PICO Unity SDK (PICO OS 6), XR Interaction Toolkit |
 | Target | PICO headset / official PICO emulator (Android, ARM64) |
 | AI in the app | _e.g. model + API, or "none"_ |
 | AI used to build it | Claude Code + PICO CLI (see [docs/AI_WORKFLOW.md](docs/AI_WORKFLOW.md)) |
@@ -36,9 +36,9 @@ _2–3 sentences: the problem, who it's for, and why it only makes sense in 3D/V
 
 Full setup steps are in [docs/SETUP.md](docs/SETUP.md). Short version:
 
-1. Install **Unity 2022.3 LTS** with **Android Build Support** (OpenJDK + SDK/NDK).
+1. Install **Unity 6000.3.24f1** with **Android Build Support** (OpenJDK + SDK/NDK).
 2. Clone this repo and open the folder in Unity Hub (**Add → Add project from disk**).
-3. Make sure the PICO Unity Integration SDK is installed (Package Manager).
+3. Make sure the PICO Unity SDK is installed (Package Manager).
 4. **File → Build Settings →** Android → open `Assets/_Project/Scenes/Main.unity` → **Build**.
 5. Install the APK in the PICO emulator or on a headset.
 

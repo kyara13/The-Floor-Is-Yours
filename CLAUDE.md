@@ -4,11 +4,13 @@
 Unity XR app for the **Build with AI – PICO Space Program** hackathon (Unity track).
 Deadline: **1 Feb 2027, 12:00 PM PST (21:00 Madrid)**. Must run on the official PICO emulator.
 
-Idea: _TBD — fill in once chosen (MUN simulator or cooking app)._
+Idea: a VR simulator to practise NMUN. The player represents France in UNEA: speech, negotiation, working paper and vote.
+Approved design (Spanish): https://claude.ai/artifact/DCMtyJf7QMH85qS8wVN6Qk
+AI understands and writes speech; fixed rules in code decide every outcome.
 
 ## Tech
-- Unity 2022.3 LTS, C#, Android (ARM64), IL2CPP
-- PICO Unity Integration SDK + XR Interaction Toolkit
+- Unity 6000.3.24f1 (LTS), C#, Android (ARM64), IL2CPP
+- PICO Unity SDK for PICO OS 6 (`com.bytedance.pico.xr`), PICO XR mode, + XR Interaction Toolkit
 - Entry scene: `Assets/_Project/Scenes/Main.unity`
 
 ## Conventions
